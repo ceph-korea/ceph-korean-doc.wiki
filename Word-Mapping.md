@@ -4,7 +4,12 @@
 
 | 원문                    | 번역                    | 비고                           |
 | :--------------------- | :--------------------- | ----------------------------: |
-| Ceph                   | Ceph                   |                               |
-| Object Storage         | 오브젝트 스토리지          |                               |
-| Block Storage          | 블록 스토리지             |                               |
-| File Storage           | 파일 스토리지             |                               |
+| Ceph | Ceph | |
+| Object Storage | 오브젝트 스토리지 | |
+| Block Storage | 블록 스토리지 | |
+| File Storage | 파일 스토리지 | |
+| Interface | 인터페이스 | |
+| API | API | |
+| S3, Swift | S3, Swift | |
+| Namespace | 네임스페이스 | |
+| Striping | 스트라이핑 | |
