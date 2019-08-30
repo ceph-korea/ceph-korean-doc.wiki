@@ -17,9 +17,6 @@
 | Cloud solution | 클라우드 솔루션 | |
 | Deployment | 배포 | |
 | Replication | 레플리케이션 | |
-| Ceph Object Store | Ceph Object Store | |
-| Ceph Block Device | Ceph Block Device | |
-| Ceph Filesystem | Ceph Filesystem | |
 | Thin-provisioning | Thin-provisioning | |
 | Image | 이미지 | |
 | In-memory | In-memory | |
