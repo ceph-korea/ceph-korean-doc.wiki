@@ -33,6 +33,10 @@
 | FUSE | FUSE | |
 | Hadoop | Hadoop | |
 | HDFS | HDFS | |
-| application | 어플리케이션 |
-| gateway | 게이트웨이 |
-| compatible | 호환 |
+| Application | 어플리케이션 |
+| Gateway | 게이트웨이 |
+| Compatible | 호환 |
+| Openstack | Openstack |
+| Daemon | 데몬 |
+| Radosgw | radosgw |
+| Client | 클라이언트 |
