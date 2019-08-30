@@ -5,7 +5,7 @@
 | 원문                    | 번역                    | 비고                           |
 | :--------------------- | :--------------------- | ----------------------------: |
 | Ceph | Ceph | |
-| Ceph Storage Cluster | Ceph 스토리지 클러스터 | |
+| Storage Cluster | 스토리지 클러스터 | |
 | Object Storage | 오브젝트 스토리지 | |
 | Block Storage | 블록 스토리지 | |
 | File Storage | 파일 스토리지 | |
