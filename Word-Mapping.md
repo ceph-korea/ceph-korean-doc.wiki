@@ -38,3 +38,4 @@
 | HDFS | HDFS | |
 | application | 어플리케이션 |
 | gateway | 게이트웨이 |
+| compatible | 호환 |
