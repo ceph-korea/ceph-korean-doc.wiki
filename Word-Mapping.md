@@ -38,5 +38,5 @@
 | Compatible | 호환 |
 | Openstack | Openstack |
 | Daemon | 데몬 |
-| Radosgw | radosgw |
+| Radosgw | Radosgw |
 | Client | 클라이언트 |
